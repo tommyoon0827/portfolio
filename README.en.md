@@ -11,45 +11,9 @@ As an intern, I rebuilt the UI and server of a CCTV monitoring system, and built
 I use Python for models and data, and TypeScript and Go for services.
 I actively propose design ideas and use AI coding tools for implementation.
 
+**Education** Hallym University, School of Data Science — Data Tech major, Big Data double major · Expected graduation Feb 2027 · [Blog](https://velog.io/@rosyoon/posts)
+
 Company projects are presented through screenshots and results instead of code.
-
-## Featured Projects
-
-### [VLM Second-Stage Verification for CCTV Weapon Detection](vlm-weapon-verification/)
-`Python` `Ollama` `Gemma 4 31B` `YOLO` · Aug 2026 · Intern  
-Re-checked weapon alarms with an in-house VLM. It filtered out all 218 false alarms, but instead of trusting that result, I checked further and found it also missed every real knife (0/5). I traced the cause to the snapshot-saving step and recovered the knife frames from the original recordings (6/6). Currently run manually (as of Nov 20, 2026).
-
-### [Pediatric Pre-Visit AI Agent](pediatric-previsit-agent/)
-`LangChain` `GPT-4o-mini` `ChromaDB` `Streamlit` · Oct–Nov 2025 · Undergraduate Researcher  
-Age-specific questionnaires, LLM guidance for each answer, summaries for medical staff, and RAG-based parenting advice. Evaluated the LLM guidance on 80 cases against hospital criteria. Seeing that each prompt revision only moved errors elsewhere, I concluded that multiple-choice items should be judged directly by hospital criteria (not yet applied in the app).
-
-### [CCTV Walking/Standing Classification](walk-stand-classification/)
-`YOLO` `Python` · Jul 2026 · Intern  
-Found that training and evaluation videos overlapped. Re-measured on live video, standing recall dropped from 96% to 31%. Replaced the dedicated model with a movement-based rule: 75.5% balanced accuracy (baseline 50%) with zero extra compute. Currently out of service.
-
-## Other Company Projects (Internship, 2026)
-
-### [Training Data Collection Features](training-dataset-collection/)
-`Nuxt 4` `TypeScript` `Prisma` `MariaDB` `ClamAV` · Aug–Sep 2026  
-Added collection, automated scanning, review, and release to a model deployment platform. Raised the YARA rule detection rate from 0.2% to 93.9%.
-
-### [CCTV Flowerpot & Baseball Bat Detection](potbat-detection/)
-`YOLO12n` `Python` · Jul 2026  
-Lightweight two-class model, completed in one day. Reduced the bat miss rate from 44% to 14%.
-
-### [CCTV Labeling Tool](cctv-labeling-tool/)
-`Python` `Tkinter` `OpenCV` `YOLO12` · Jul–Aug 2026  
-Automatic and manual labeling from video to YOLO datasets, with a review mode. Used to create 2,818 ground-truth boxes for walking/standing and a 380-frame evaluation set for flowerpot/bat.
-
-### [CCTV Monitoring System Rewrite](cctv-control-system/)
-`Vue 3` `TypeScript` `Go` `PostgreSQL` · Jul–Aug 2026  
-Replacement for a legacy PHP monitoring system. 41 screens and 115 APIs, developed solo.
-
-## Other University Projects (2025)
-
-### [Waste Classification & Recycling Guide App](waste-classification-app/)
-`Python` `PyTorch` `ChromaDB` · Mar–Jul 2025  
-Data lead on a four-person team. Built a 15-class dataset of about 14,600 images (re-labeled about 10,000 myself). Won a bronze prize at the Hallym University Capstone Design Competition, then extended the project into a recycling guidance chatbot that won a bronze prize at the Chuncheon City Generative AI Idea Competition.
 
 ## Experience
 
@@ -64,6 +28,44 @@ Data lead on a four-person team. Built a 15-class dataset of about 14,600 images
 - Researched cheminformatics-based deep learning models; developed an LLM chatbot
 
 Other: TA for "Statistics in Everyday Life" (Mar–Dec 2025) · Claion AI Developer Intern (Jan–Feb 2025) · ZIOVISION Data Labeling Intern (Jul–Aug 2024)
+
+## Featured Projects
+
+### [VLM Second-Stage Verification for CCTV Weapon Detection](vlm-weapon-verification/)
+`Python` `Ollama` `Gemma 4 31B` `YOLO` · Aug 2026 · Intern  
+Re-checked weapon alarms with an in-house VLM. It filtered out all 218 false alarms, but instead of trusting that result, I checked further and found it also missed every real knife (0/5). I traced the cause to the snapshot-saving step and recovered the knife frames from the original recordings (6/6). Currently run manually (as of Nov 20, 2026).
+
+### [CCTV Walking/Standing Classification](walk-stand-classification/)
+`YOLO` `Python` · Jul 2026 · Intern  
+Found that training and evaluation videos overlapped. Re-measured on live video, standing recall dropped from 96% to 31%. Replaced the dedicated model with a movement-based rule: 75.5% balanced accuracy (baseline 50%) with zero extra compute. Currently out of service.
+
+### [Pediatric Pre-Visit AI Agent](pediatric-previsit-agent/)
+`LangChain` `GPT-4o-mini` `ChromaDB` `Streamlit` · Oct–Nov 2025 · Undergraduate Researcher  
+Age-specific questionnaires, LLM guidance for each answer, summaries for medical staff, and RAG-based parenting advice. Evaluated the LLM guidance on 80 cases against hospital criteria. Seeing that each prompt revision only moved errors elsewhere, I concluded that multiple-choice items should be judged directly by hospital criteria (not yet applied in the app).
+
+## Other Company Projects (Internship, 2026)
+
+### [Training Data Collection Features](training-dataset-collection/)
+`Nuxt 4` `TypeScript` `Prisma` `MariaDB` `ClamAV` · Aug–Sep 2026  
+Added collection, automated scanning, review, and release to a model deployment platform. Raised the YARA rule detection rate from 0.2% to 93.9%.
+
+### [CCTV Labeling Tool](cctv-labeling-tool/)
+`Python` `Tkinter` `OpenCV` `YOLO12` · Jul–Aug 2026  
+Automatic and manual labeling from video to YOLO datasets, with a review mode. Used to create 2,818 ground-truth boxes for walking/standing and a 380-frame evaluation set for flowerpot/bat.
+
+### [CCTV Monitoring System Rewrite](cctv-control-system/)
+`Vue 3` `TypeScript` `Go` `PostgreSQL` · Jul–Aug 2026  
+Replacement for a legacy PHP monitoring system. 41 screens and 115 APIs, developed solo.
+
+### [CCTV Flowerpot & Baseball Bat Detection](potbat-detection/)
+`YOLO12n` `Python` · Jul 2026  
+Lightweight two-class model, completed in one day. Reduced the bat miss rate from 44% to 14%.
+
+## Other University Projects (2025)
+
+### [Waste Classification & Recycling Guide App](waste-classification-app/)
+`Python` `PyTorch` `ChromaDB` · Mar–Jul 2025  
+Data lead on a four-person team. Built a 15-class dataset of about 14,600 images (re-labeled about 10,000 myself). Won a bronze prize at the Hallym University Capstone Design Competition, then extended the project into a recycling guidance chatbot that won a bronze prize at the Chuncheon City Generative AI Idea Competition.
 
 ## Skills
 
@@ -84,7 +86,3 @@ Other: TA for "Statistics in Everyday Life" (Mar–Dec 2025) · Claion AI Develo
 - **Outstanding Mentor, Academic Probation Mentoring** — One-on-one study strategy coaching; mentees' GPA rose by about 2.0 points (Mar–Jun 2025)
 
 Certifications: MOS PowerPoint 2016, MOS Access 2016
-
-## Education
-
-Hallym University, School of Data Science — Data Tech major, Big Data double major · Expected graduation Feb 2027
