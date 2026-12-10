@@ -50,3 +50,41 @@ Replacement for a legacy PHP monitoring system. 41 screens and 115 APIs, develop
 ### [Waste Classification & Recycling Guide App](waste-classification-app/)
 `Python` `PyTorch` `ChromaDB` · Mar–Jul 2025  
 Data lead on a four-person team. Built a 15-class dataset of about 14,600 images (re-labeled about 10,000 myself). Won a bronze prize at the Hallym University Capstone Design Competition, then extended the project into a recycling guidance chatbot that won a bronze prize at the Chuncheon City Generative AI Idea Competition.
+
+## Experience
+
+**Secure Systems (시큐어시스템즈)** · AI Vision Engineer Intern · Jul 2026 – present
+- Deployed walking/standing classification, object detection, and VLM re-verification to a live CCTV monitoring system
+- Built an evaluation harness and a training data pipeline; rewrote the monitoring system's UI and server
+
+**DASH Lab** · Undergraduate Researcher (AI Agent Developer) · Oct 2025 – Mar 2026
+- Led development of the pediatric pre-visit agent; designed models for an emergency recommendation system
+
+**APC Lab** · Undergraduate Researcher (Deep Learning Researcher) · Mar – Aug 2025
+- Researched cheminformatics-based deep learning models; developed an LLM chatbot
+
+Other: TA for "Statistics in Everyday Life" (Mar–Dec 2025) · Claion AI Developer Intern (Jan–Feb 2025) · ZIOVISION Data Labeling Intern (Jul–Aug 2024)
+
+## Skills
+
+| Area | Skills | Used in |
+|---|---|---|
+| LLM | LangChain · OpenAI API (GPT-4o-mini) · RAG · ChromaDB · Prompt Engineering · Streamlit | Pediatric pre-visit agent, recycling guidance chatbot |
+| ML · Vision | PyTorch · Ultralytics YOLO · EfficientNet · OpenCV · Ollama (VLM) | Walking/standing classification, flowerpot & bat detection, VLM second-stage verification |
+| Language · Data | Python · R · Pydantic · Data pipelines · Quality review | Training data collection, labeling tool, 14,600-image dataset |
+| Web · Backend | TypeScript · Vue 3 · Nuxt · Go · PostgreSQL · MariaDB · OpenSearch | Monitoring system rewrite, training data collection |
+
+## Awards & Activities
+
+- **Grand Prize** — Hallym University Field Training Semester Best Essay Contest (Oct 2026)
+- **Excellence Award** — Liberal Arts Course Development Contest; designed a course on prompt engineering methodology (Nov 2025)
+- **Bronze Prize** — Chuncheon City Generative AI Idea Competition (Jul 2025)
+- **Bronze Prize** — Hallym University Capstone Design Competition (2025)
+- **Solverton New York (Impact Track)** — Global career platform PoC based on on-site validation interviews at CUNY (Jan–Feb 2026)
+- **Outstanding Mentor, Academic Probation Mentoring** — One-on-one study strategy coaching; mentees' GPA rose by about 2.0 points (Mar–Jun 2025)
+
+Certifications: MOS PowerPoint 2016, MOS Access 2016
+
+## Education
+
+Hallym University, School of Data Science — Data Tech major, Big Data double major · Expected graduation Feb 2027

@@ -50,3 +50,41 @@ AI 엔지니어를 목표로 하고 있습니다.
 ### [쓰레기 분류·재활용 가이드 앱](waste-classification-app/)
 `Python` `PyTorch` `ChromaDB` · 2025.03\~07  
 4인 팀 중 데이터 담당. 15종 분류 데이터 약 14,600장 구축(약 1만 장 직접 재분류). 캡스톤 디자인 경진대회 동상, 이를 분리배출 안내 챗봇으로 발전시켜 춘천시 생성형 AI 아이디어 경진대회 동상.
+
+## 경력
+
+**시큐어시스템즈** · AI Vision Engineer 인턴 · 2026.07 ~ 현재
+- 운영 CCTV 관제 시스템에 걷기·서기 판정, 객체 탐지, VLM 재판독 투입
+- 평가 하네스와 학습 데이터 파이프라인 구축, 관제 시스템 화면·서버 재작성
+
+**DASH Lab** · 학부 연구생 (AI Agent Developer) · 2025.10 ~ 2026.03
+- 소아과 문진 지원 에이전트 개발 주도, 응급 추천 시스템 모델 설계
+
+**APC Lab** · 학부 연구생 (Deep Learning Researcher) · 2025.03 ~ 2025.08
+- 화학정보학 기반 딥러닝 모델 연구, LLM 챗봇 개발
+
+그 밖의 경험: 「생활 속의 통계학」 TA (2025.03\~12) · Claion AI Developer Intern (2025.01\~02) · ZIOVISION 데이터 라벨링 인턴 (2024.07\~08)
+
+## 기술
+
+| 분야 | 기술 | 쓴 곳 |
+|---|---|---|
+| LLM | LangChain · OpenAI API (GPT-4o-mini) · RAG · ChromaDB · Prompt Engineering · Streamlit | 소아과 문진 에이전트, 분리배출 챗봇 |
+| ML · Vision | PyTorch · Ultralytics YOLO · EfficientNet · OpenCV · Ollama (VLM) | 걷기·서기 판정, 화분·방망이 탐지, VLM 2차 판독 |
+| Language · Data | Python · R · Pydantic · 데이터 파이프라인 · 품질 검수 | 학습 데이터 수집 기능, 라벨링 도구, 데이터셋 14,600장 구축 |
+| Web · Backend | TypeScript · Vue 3 · Nuxt · Go · PostgreSQL · MariaDB · OpenSearch | 관제 시스템 재작성, 학습 데이터 수집 기능 |
+
+## 수상 · 활동
+
+- **대상** — 한림대 현장실습학기제 우수 수기 공모전 (2026.10)
+- **우수상** — 교양 교과목 개발 공모전, 프롬프트 엔지니어링 방법론 교양 설계 (2025.11)
+- **동상** — 춘천시 생성형 AI 아이디어 경진대회 (2025.07)
+- **동상** — 한림대 캡스톤 디자인 경진대회 (2025)
+- **Solverton New York (Impact Track)** — CUNY 현지 검증 인터뷰 기반 글로벌 커리어 플랫폼 PoC (2026.01\~02)
+- **학사경고자 멘토링 우수 멘토** — 1:1 학습 전략 지도로 멘티 학점 약 2.0점 상승 (2025.03\~06)
+
+자격증: MOS PowerPoint 2016, MOS Access 2016
+
+## 학력
+
+한림대학교 데이터사이언스학부 데이터테크 전공 · 빅데이터 복수전공 · 2027.02 졸업 예정
