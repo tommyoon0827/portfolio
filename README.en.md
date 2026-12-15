@@ -18,7 +18,7 @@ Company projects are presented through screenshots and results instead of code.
 **APC Lab** · Undergraduate Researcher (Deep Learning Researcher) · Mar – Aug 2025
 - Researched cheminformatics-based deep learning models; developed an LLM chatbot
 
-Other: TA for "Statistics in Everyday Life" (Mar–Dec 2025) · Claion AI Developer Intern (Jan–Feb 2025) · ZIOVISION Data Labeling Intern (Jul 2024)
+Other: TA for "Statistics in Everyday Life" (Mar 2025–Jun 2026) · Claion AI Developer Intern (Jan–Feb 2025) · ZIOVISION Data Labeling Intern (Jul 2024)
 
 ## Featured Projects
 
@@ -72,8 +72,8 @@ Handled data on a three-person team. Built a 15-class dataset of about 14,600 im
 - **Grand Prize** — Hallym University Field Training Semester Best Essay Contest (Nov 2026)
 - **Excellence Award** — Liberal Arts Course Development Contest; designed a course on prompt engineering methodology (Nov 2025)
 - **Honorable Mention** — Chuncheon City Generative AI Idea Competition (Jul 2025)
-- **Bronze Prize** — Hallym University Capstone Design Competition (2025)
+- **Bronze Prize** — Hallym University Capstone Design Competition (Jun 2025)
 - **Solverton New York (Impact Track)** — Planned and presented in English "Global Campus AI", a RAG-based assistant for international students, based on on-site interviews in New York (Jan–Feb 2026)
-- **Mentor, Academic Probation Mentoring** — One-on-one study strategy coaching for a student on academic probation, 8 meetings over the semester (Mar–Jun 2025)
+- **Mentor, Academic Probation Mentoring** — One-on-one study strategy coaching for a student on academic probation (Mar–Jun 2025)
 
 Certifications: MOS PowerPoint 2016, MOS Access 2016
