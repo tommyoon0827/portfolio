@@ -74,7 +74,7 @@ Handled data on a three-person team. Built a 15-class dataset of about 14,600 im
 
 ## Awards & Activities
 
-- **Grand Prize** — Hallym University Field Training Semester Best Essay Contest (Oct 2026)
+- **Grand Prize** — Hallym University Field Training Semester Best Essay Contest (Nov 2026)
 - **Excellence Award** — Liberal Arts Course Development Contest; designed a course on prompt engineering methodology (Nov 2025)
 - **Honorable Mention** — Chuncheon City Generative AI Idea Competition (Jul 2025)
 - **Bronze Prize** — Hallym University Capstone Design Competition (2025)
