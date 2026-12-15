@@ -18,7 +18,7 @@
 **APC Lab** · 학부 연구생 (Deep Learning Researcher) · 2025.03 ~ 2025.08
 - 화학정보학 기반 딥러닝 모델 연구, LLM 챗봇 개발
 
-그 밖의 경험: 「생활 속의 통계학」 TA (2025.03\~12) · Claion AI Developer Intern (2025.01\~02) · ZIOVISION 데이터 라벨링 인턴 (2024.07)
+그 밖의 경험: 「생활 속의 통계학」 TA (2025.03\~2026.06) · Claion AI Developer Intern (2025.01\~02) · ZIOVISION 데이터 라벨링 인턴 (2024.07)
 
 ## 대표 프로젝트
 
