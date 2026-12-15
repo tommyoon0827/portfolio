@@ -2,14 +2,10 @@
 
 [한국어](README.md) | English
 
-I'm aiming to become an AI engineer.
-**After seeing models that scored well in training behave very differently in front of live cameras more than once, I now revisit the data and the evaluation before changing the model.**
+**An AI engineer who revisits the data and the evaluation before changing the model.**
 
-I've built the whole path and put it into production: training and evaluating models, the data pipelines they depend on, and the UI and servers that present their results.
-At university, I built a pediatric pre-visit questionnaire agent and a RAG-based parenting advice chatbot with LangChain and GPT-4o-mini.
-As an intern, I rebuilt the UI and server of a CCTV monitoring system, and built the vision models running on it along with a platform for collecting their training data.
-I use Python for models and data, and TypeScript and Go for services.
-I actively propose design ideas and use AI coding tools for implementation.
+I don't take good scores at face value; I look for the cause in the data and the pipeline.
+I build everything myself, from model training and evaluation to data pipelines, web UIs and servers.
 
 **Education** Hallym University, School of Data Science — Data Tech major, Big Data double major · Expected graduation Feb 2027 · [Blog](https://velog.io/@rosyoon/posts)
 
