@@ -2,8 +2,6 @@
 
 [한국어](README.md) | English
 
-I added AI to a CCTV system in live operation and rebuilt its monitoring web app on my own.
-
 **Education** Hallym University, School of Data Science — Data Tech major, Big Data double major · Expected graduation Feb 2027 · [Blog](https://velog.io/@rosyoon/posts)
 
 Company projects are presented through screenshots and results instead of code.
